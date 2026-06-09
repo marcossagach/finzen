@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 150 30% 98%;
+    --foreground: 160 20% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 160 20% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 160 20% 12%;
+    --primary: 142 71% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 217 91% 60%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 150 16% 95%;
+    --muted-foreground: 160 8% 45%;
+    --accent: 150 30% 94%;
+    --accent-foreground: 160 20% 18%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --border: 150 14% 90%;
+    --input: 150 14% 90%;
+    --ring: 142 71% 45%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 160 24% 7%;
+    --foreground: 150 12% 92%;
+    --card: 160 22% 10%;
+    --card-foreground: 150 12% 92%;
+    --popover: 160 22% 10%;
+    --popover-foreground: 150 12% 92%;
+    --primary: 142 64% 48%;
+    --primary-foreground: 160 24% 7%;
+    --secondary: 217 91% 62%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 160 16% 15%;
+    --muted-foreground: 150 8% 60%;
+    --accent: 160 16% 16%;
+    --accent-foreground: 150 12% 92%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --warning: 38 92% 55%;
+    --warning-foreground: 160 24% 7%;
+    --border: 160 14% 18%;
+    --input: 160 14% 18%;
+    --ring: 142 64% 48%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  h1, h2, h3 {
+    font-family: 'Sora', system-ui, sans-serif;
+  }
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: hsl(var(--border)); border-radius: 99px; }

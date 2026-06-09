@@ -1,0 +1,17 @@
+{
+  "name": "finzen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FinZen - Gestao financeira pessoal simples e visual",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:client": "npm --workspace client run dev",
+    "dev:server": "npm --workspace server run dev",
+    "build": "npm --workspace client run build",
+    "start": "npm --workspace server run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
