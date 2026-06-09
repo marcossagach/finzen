@@ -17,10 +17,11 @@ router.get(
     if (!code) return res.status(400).send('Code ausente');
     const user = await handleCallback(code);
     const token = signSession(user);
-    res.cookie(COOKIE_NAME, token, {
+  res.cookie(COOKIE_NAME, token, {
       httpOnly: true,
       secure: isProd,
       sameSite: isProd ? 'none' : 'lax',
+      partitioned: isProd,
       maxAge: 30 * 24 * 60 * 60 * 1000,
     });
     res.redirect(config.clientUrl);
